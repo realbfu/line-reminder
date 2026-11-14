@@ -10,6 +10,7 @@ Thumbs.db
 *.pem
 *.key
 credentials*.json
+service-account*.json
 .clasprc.json
 
 # 本機預覽用的暫存檔

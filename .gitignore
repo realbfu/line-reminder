@@ -17,3 +17,7 @@ service-account*.json
 demo.html
 demo.js
 node_modules/
+
+# 憑證與簽章金鑰檔：網頁是公開的，絕不能把這類檔案傳上去
+*.p12
+*.keystore

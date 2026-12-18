@@ -21,3 +21,7 @@ node_modules/
 # 憑證與簽章金鑰檔：網頁是公開的，絕不能把這類檔案傳上去
 *.p12
 *.keystore
+
+# 執行紀錄與 Python 快取
+*.log
+__pycache__/
